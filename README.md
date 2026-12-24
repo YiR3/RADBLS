@@ -52,6 +52,7 @@ All experiments use the entire saved train/test partition. No experiment resampl
 - main_IP, main_PU and main_HOU perform classification experiments on the corresponding datasets.
 - main_robustness evaluates robustness to spectral and label noise
 - main_feature_ablation compares classification performance using different input features.
+- run_OA_paired_test performs statistical significance tests based on paired OA values.
 
 The scripts display means and sample standard deviations and write per-split CSVs to results/. OA and AA are percentages. Kappa is unscaled.
 
