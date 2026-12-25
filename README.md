@@ -17,6 +17,8 @@ For Pavia University or Houston, change `dataset` in splits.m to 'PU' or 'HOU' a
 
 ## Environment
 
+Tested with MATLAB R2022a.
+
 | Product | Functions used |
 | --- | --- |
 | MATLAB | sylvester, svd, eig, pinv |
